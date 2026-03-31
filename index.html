@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ajay Gupta - Chemistry Teacher</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #f5f7fb;
+}
+
+/* Navbar */
+header {
+  background: #0d6efd;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  background: #084298;
+  position: sticky;
+  top: 0;
+}
+
+nav a {
+  color: white;
+  padding: 14px 20px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background: #0d6efd;
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(to right, #0d6efd, #6ea8fe);
+  color: white;
+  padding: 100px 20px;
+  text-align: center;
+  animation: fadeIn 2s;
+}
+
+.hero h2 {
+  font-size: 40px;
+}
+
+.btn {
+  padding: 12px 25px;
+  margin: 10px;
+  background: white;
+  color: #0d6efd;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.1);
+}
+
+/* Sections */
+section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+/* Cards */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  background: white;
+  width: 280px;
+  margin: 15px;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: 0.4s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+/* Inputs */
+input, textarea {
+  width: 80%;
+  padding: 10px;
+  margin: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+/* Footer */
+footer {
+  background: #084298;
+  color: white;
+  padding: 20px;
+}
+
+/* WhatsApp Button */
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25D366;
+  color: white;
+  padding: 15px;
+  border-radius: 50%;
+  font-size: 20px;
+  text-decoration: none;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Ajay Gupta</h1>
+  <p>Master Chemistry with Easy Concepts</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#courses">Courses</a>
+  <a href="#notes">Notes</a>
+  <a href="#videos">Videos</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<!-- Hero -->
+<section class="hero" id="home">
+  <h2>Hi, I am Ajay Gupta</h2>
+  <p>Your Chemistry Mentor for Class 11, 12 & JEE/NEET</p>
+  <button class="btn">Join Classes</button>
+  <button class="btn">Watch Videos</button>
+</section>
+
+<!-- About -->
+<section id="about">
+  <h2>About Me</h2>
+  <p>I am Ajay Gupta, an experienced Chemistry teacher helping students master concepts easily.</p>
+  <p>Concept-based teaching | Easy tricks | Exam-focused preparation</p>
+</section>
+
+<!-- Courses -->
+<section id="courses">
+  <h2>Courses</h2>
+  <div class="container">
+    <div class="card">
+      <h3>Class 11</h3>
+      <p>Strong fundamentals with deep concepts</p>
+    </div>
+    <div class="card">
+      <h3>Class 12</h3>
+      <p>Board + Competitive exam preparation</p>
+    </div>
+    <div class="card">
+      <h3>JEE / NEET</h3>
+      <p>Advanced problems + shortcuts</p>
+    </div>
+  </div>
+</section>
+
+<!-- Notes -->
+<section id="notes">
+  <h2>Notes</h2>
+  <p>Download chapter-wise notes</p>
+  <button class="btn">Download PDFs</button>
+</section>
+
+<!-- Videos -->
+<section id="videos">
+  <h2>Video Lectures</h2>
+  <iframe width="300" height="200" src="https://www.youtube.com/embed/dQw4w9WgXcQ"></iframe>
+</section>
+
+<!-- Testimonials -->
+<section>
+  <h2>Student Results</h2>
+  <div class="container">
+    <div class="card">"Scored 95% in Chemistry!" ⭐⭐⭐⭐⭐</div>
+    <div class="card">"Best teacher for NEET prep" ⭐⭐⭐⭐⭐</div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section>
+  <h2>FAQ</h2>
+  <p><b>Classes mode?</b> Online + Offline</p>
+  <p><b>Notes milte hain?</b> Yes, free PDFs</p>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <h2>Contact</h2>
+  <input type="text" placeholder="Your Name"><br>
+  <input type="email" placeholder="Your Email"><br>
+  <textarea placeholder="Message"></textarea><br>
+  <button class="btn">Send</button>
+</section>
+
+<footer>
+  <p>© 2026 Ajay Gupta | Chemistry Classes</p>
+</footer>
+
+<!-- WhatsApp -->
+<a class="whatsapp" href="https://wa.me/919876543210" target="_blank">💬</a>
+
+</body>
+</html>
